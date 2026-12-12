@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SPR644BC6B.com.johannesweisser.pixelreisewelt"],
+        "components": [
+          { "/": "/join/*", "comment": "Einladungslinks" }
+        ]
+      }
+    ]
+  }
+}
